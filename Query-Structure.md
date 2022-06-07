@@ -1,10 +1,16 @@
-GET 
-Params: limit=<limit>
+GET  -> But query in header 
+
+
+POST
 Body: 
 {
-        "category": "category,
-        "tags": ["tag", "tag"],
-        "difficulty: "category"
+        "questionID" : number,
+        "question" : string,
+        "answer" : string , 
+        "category": string,
+        "tags": [ string, string],
+        "difficulty: "level",
+        "status" : string
 }
 
 
